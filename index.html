@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juguetería Cebra — Juguetes que dan vuelta el mundo</title>
+<meta name="description" content="Juguetería Cebra: miles de juguetes con envío en 24 hs gratis desde $33.000 en CABA y GBA. Barbies, peluches, autos a batería, juegos de mesa y más. 3 cuotas sin interés.">
+<meta name="theme-color" content="#14121f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Juguetería Cebra — Juguetes que dan vuelta el mundo">
+<meta property="og:description" content="Envíos en 24 hs gratis desde $33.000 en CABA y GBA. Novedades, ofertas y las marcas que más gustan.">
+<meta property="og:url" content="https://www.cebra.com.ar/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Store","name":"Juguetería Cebra","url":"https://www.cebra.com.ar/","telephone":"+54 11 2193-1124","email":"hola@cebra.com.ar","address":{"@type":"PostalAddress","streetAddress":"Carlos Pellegrini 445","addressLocality":"CABA","addressCountry":"AR"},"priceRange":"$$"}
+</script>
+<style>
+:root{
+  --ink:#14121f;
+  --paper:#fff9f0;
+  --pink:#ff2e88;
+  --yellow:#ffc933;
+  --cyan:#19c2d8;
+  --purple:#7c4dff;
+  --green:#2ec27e;
+  --r:22px;
+  --border:3px solid var(--ink);
+  --pop:8px 8px 0 var(--ink);
+  --font-display:"Fredoka",system-ui,sans-serif;
+  --font-body:"Nunito",system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);background:var(--paper);color:var(--ink);overflow-x:hidden}
+img{max-width:100%}
+a{color:inherit}
+button{font-family:inherit;cursor:pointer}
+
+/* ---------- utilidades ---------- */
+.zebra{background:repeating-linear-gradient(-45deg,var(--ink) 0 14px,var(--paper) 14px 28px)}
+.wrap{width:min(1200px,92%);margin-inline:auto}
+.tag{display:inline-block;font-family:var(--font-display);font-weight:600;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;background:var(--ink);color:var(--paper);padding:.35rem .8rem;border-radius:999px}
+
+/* ---------- marquee ---------- */
+.marquee{background:var(--ink);color:var(--paper);overflow:hidden;border-bottom:var(--border);padding:.55rem 0}
+.marquee-track{display:flex;gap:3rem;width:max-content;animation:slide 22s linear infinite;font-family:var(--font-display);font-weight:500;font-size:.95rem;white-space:nowrap}
+.marquee-track span b{color:var(--yellow)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:var(--border)}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.5rem;text-decoration:none;font-family:var(--font-display);font-weight:700;font-size:1.7rem;line-height:1}
+.logo .z{font-size:2rem;filter:drop-shadow(2px 2px 0 rgba(0,0,0,.15));transition:transform .3s}
+.logo:hover .z{transform:rotate(-12deg) scale(1.15)}
+.logo small{font-size:.75rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--pink)}
+.search{flex:1;display:flex;align-items:center;gap:.5rem;background:#fff;border:var(--border);border-radius:999px;padding:.55rem 1rem;box-shadow:4px 4px 0 var(--ink);transition:box-shadow .15s,transform .15s}
+.search:focus-within{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--pink)}
+.search input{flex:1;border:0;outline:0;font-family:var(--font-body);font-size:1rem;background:transparent}
+.btn{font-family:var(--font-display);font-weight:600;font-size:1rem;background:var(--yellow);border:var(--border);border-radius:999px;padding:.6rem 1.3rem;box-shadow:4px 4px 0 var(--ink);transition:transform .12s,box-shadow .12s;text-decoration:none;display:inline-block;text-align:center}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.btn.pink{background:var(--pink);color:#fff}
+.btn.ghost{background:#fff}
+.cart-btn{position:relative}
+.cart-badge{position:absolute;top:-8px;right:-6px;background:var(--pink);color:#fff;font-family:var(--font-display);font-size:.75rem;font-weight:600;min-width:22px;height:22px;border-radius:999px;display:grid;place-items:center;border:2px solid var(--ink);transition:transform .2s}
+.cart-badge.pop{animation:pop .35s}
+@keyframes pop{40%{transform:scale(1.5)}}
+nav.menu{display:flex;gap:.2rem;overflow-x:auto;scrollbar-width:none;padding:.1rem 0 .7rem}
+nav.menu::-webkit-scrollbar{display:none}
+nav.menu a{font-family:var(--font-display);font-weight:500;text-decoration:none;padding:.4rem .9rem;border-radius:999px;border:2px solid transparent;white-space:nowrap;transition:.15s}
+nav.menu a:hover{border-color:var(--ink);background:#fff;box-shadow:3px 3px 0 var(--ink);transform:translate(-1px,-1px)}
+nav.menu a.ofertas{background:var(--pink);color:#fff;border-color:var(--ink)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:4.5rem 0 5.5rem;overflow:hidden}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;animation:drift 14s ease-in-out infinite alternate;pointer-events:none}
+.blob.b1{width:420px;height:420px;background:var(--yellow);top:-120px;left:-100px}
+.blob.b2{width:380px;height:380px;background:var(--cyan);bottom:-140px;right:-80px;animation-delay:-5s}
+.blob.b3{width:300px;height:300px;background:var(--pink);top:30%;right:18%;opacity:.3;animation-delay:-9s}
+@keyframes drift{to{transform:translate(40px,-30px) scale(1.15)}}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.hero h1{font-family:var(--font-display);font-weight:700;font-size:clamp(2.4rem,6vw,4.3rem);line-height:1.02;letter-spacing:-.01em}
+.hero h1 .hl{position:relative;display:inline-block;color:#fff;background:var(--pink);padding:.02em .18em;border-radius:.18em;transform:rotate(-1.5deg);box-shadow:5px 5px 0 var(--ink)}
+.hero h1 .hl2{color:var(--purple)}
+.hero p.sub{margin:1.2rem 0 1.8rem;font-size:1.15rem;font-weight:700;max-width:34rem}
+.hero p.sub b{background:var(--yellow);padding:.05em .35em;border-radius:.4em;box-decoration-break:clone}
+.hero-ctas{display:flex;gap:.9rem;flex-wrap:wrap}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2.2rem;flex-wrap:wrap}
+.stat{font-family:var(--font-display)}
+.stat b{display:block;font-size:1.6rem;font-weight:700}
+.stat span{font-size:.85rem;font-weight:600;opacity:.75}
+.hero-art{position:relative;height:420px}
+.float{position:absolute;font-size:clamp(3rem,7vw,5.2rem);filter:drop-shadow(4px 6px 0 rgba(20,18,31,.18));animation:floaty 5s ease-in-out infinite;cursor:default;transition:transform .2s;will-change:transform}
+.float:hover{transform:scale(1.25) rotate(8deg)!important}
+@keyframes floaty{50%{transform:translateY(-18px) rotate(4deg)}}
+.f1{top:4%;left:8%;animation-delay:0s}
+.f2{top:0;right:14%;animation-delay:-1.2s}
+.f3{top:34%;left:0;animation-delay:-2.4s}
+.f4{top:38%;right:2%;animation-delay:-.6s}
+.f5{bottom:6%;left:22%;animation-delay:-1.8s}
+.f6{bottom:0;right:20%;animation-delay:-3s}
+.f7{top:16%;left:44%;animation-delay:-2.1s}
+.hero-card{position:absolute;bottom:-10px;left:50%;transform:translateX(-50%) rotate(-2deg);background:#fff;border:var(--border);border-radius:var(--r);box-shadow:var(--pop);padding:.8rem 1.2rem;font-family:var(--font-display);font-weight:600;display:flex;gap:.6rem;align-items:center;white-space:nowrap}
+.hero-card .dot{width:12px;height:12px;border-radius:50%;background:var(--green);animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.3}}
+
+/* ---------- secciones ---------- */
+section{padding:3.2rem 0}
+.sec-head{display:flex;align-items:end;justify-content:space-between;gap:1rem;margin-bottom:1.6rem}
+.sec-head h2{font-family:var(--font-display);font-weight:700;font-size:clamp(1.7rem,4vw,2.4rem);line-height:1}
+.sec-head h2 em{font-style:normal;color:var(--pink)}
+.sec-head a{font-family:var(--font-display);font-weight:600;text-decoration:none;border-bottom:3px solid var(--yellow)}
+.sec-head a:hover{border-color:var(--pink)}
+
+/* chips edad */
+.chips{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{font-family:var(--font-display);font-weight:500;background:#fff;border:var(--border);border-radius:999px;padding:.45rem 1.1rem;box-shadow:3px 3px 0 var(--ink);transition:.12s}
+.chip:hover,.chip.on{background:var(--cyan);transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink)}
+
+/* categorías */
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:1rem}
+.cat{position:relative;background:#fff;border:var(--border);border-radius:var(--r);padding:1.3rem 1rem 1.1rem;text-align:center;text-decoration:none;box-shadow:5px 5px 0 var(--ink);transition:transform .15s,box-shadow .15s;overflow:hidden}
+.cat:nth-child(odd){transform:rotate(-1deg)}
+.cat:nth-child(even){transform:rotate(1deg)}
+.cat:hover{transform:translate(-3px,-3px) rotate(0);box-shadow:9px 9px 0 var(--pink)}
+.cat .emo{font-size:2.6rem;display:block;margin-bottom:.5rem;transition:transform .25s}
+.cat:hover .emo{transform:scale(1.3) rotate(-8deg)}
+.cat b{font-family:var(--font-display);font-weight:600;font-size:1.02rem}
+.cat small{display:block;font-weight:700;font-size:.75rem;opacity:.6;margin-top:.15rem}
+
+/* productos */
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(240px,1fr);gap:1.1rem;overflow-x:auto;padding:.4rem .4rem 1.2rem;scroll-snap-type:x mandatory}
+.rail>*{scroll-snap-align:start}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.1rem}
+.card{position:relative;background:#fff;border:var(--border);border-radius:var(--r);box-shadow:6px 6px 0 var(--ink);transition:transform .18s,box-shadow .18s;transform-style:preserve-3d;will-change:transform}
+.card:hover{box-shadow:10px 10px 0 var(--ink)}
+.card .art{height:170px;display:grid;place-items:center;font-size:4.6rem;border-bottom:var(--border);border-radius:19px 19px 0 0;position:relative;overflow:hidden}
+.card .art::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.55),transparent 55%)}
+.card .art span{transition:transform .3s;filter:drop-shadow(3px 5px 0 rgba(20,18,31,.15))}
+.card:hover .art span{transform:scale(1.18) rotate(-6deg)}
+.a-pink{background:linear-gradient(135deg,#ffd9e8,#ffeef5)}
+.a-cyan{background:linear-gradient(135deg,#c9f2f7,#e8fbfd)}
+.a-yellow{background:linear-gradient(135deg,#ffedbc,#fff8e1)}
+.a-purple{background:linear-gradient(135deg,#e4d9ff,#f3eeff)}
+.a-green{background:linear-gradient(135deg,#d2f5e3,#eBFBF2)}
+.badge{position:absolute;top:12px;left:12px;background:var(--yellow);border:2px solid var(--ink);font-family:var(--font-display);font-weight:700;font-size:.85rem;padding:.25rem .7rem;border-radius:999px;transform:rotate(-6deg);box-shadow:2px 2px 0 var(--ink);z-index:2}
+.badge.hot{background:var(--pink);color:#fff}
+.card .info{padding:1rem 1.1rem 1.2rem}
+.card .info .name{font-family:var(--font-display);font-weight:600;font-size:1.02rem;line-height:1.15;min-height:2.4em}
+.card .price{display:flex;align-items:baseline;gap:.5rem;margin:.55rem 0 .8rem;flex-wrap:wrap}
+.card .price b{font-family:var(--font-display);font-size:1.45rem;font-weight:700}
+.card .price s{opacity:.55;font-size:.9rem}
+.card .price small{width:100%;font-size:.75rem;font-weight:700;color:var(--green)}
+.buy{width:100%;background:var(--ink);color:var(--paper);border:var(--border);border-radius:999px;padding:.6rem;font-family:var(--font-display);font-weight:600;font-size:1rem;transition:.15s}
+.buy:hover{background:var(--pink);transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--ink)}
+.buy:active{transform:translate(1px,1px);box-shadow:none}
+.no-results{display:none;font-family:var(--font-display);font-weight:600;font-size:1.2rem;padding:2rem;text-align:center;opacity:.7}
+
+/* oferta countdown */
+.oferta-band{background:var(--ink);color:var(--paper);border-block:var(--border);position:relative;overflow:hidden}
+.oferta-band .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;padding:1.6rem 0}
+.oferta-band h2{font-family:var(--font-display);font-weight:700;font-size:clamp(1.5rem,4vw,2.2rem)}
+.oferta-band h2 em{font-style:normal;color:var(--yellow)}
+.count{display:flex;gap:.6rem}
+.count div{background:var(--paper);color:var(--ink);border-radius:14px;padding:.5rem .7rem;text-align:center;min-width:64px;border:3px solid var(--paper)}
+.count b{display:block;font-family:var(--font-display);font-size:1.5rem;font-weight:700;line-height:1}
+.count span{font-size:.68rem;font-weight:900;text-transform:uppercase;letter-spacing:.06em}
+
+/* newsletter */
+.news{position:relative}
+.news .card-news{position:relative;background:#fff;border:var(--border);border-radius:var(--r);box-shadow:10px 10px 0 var(--pink);padding:2.2rem;text-align:center;max-width:640px;margin-inline:auto}
+.news h2{font-family:var(--font-display);font-weight:700;font-size:clamp(1.6rem,4vw,2.2rem);margin-bottom:.4rem}
+.news p{font-weight:700;opacity:.8;margin-bottom:1.3rem}
+.news form{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center}
+.news input{flex:1;min-width:220px;border:var(--border);border-radius:999px;padding:.7rem 1.2rem;font-family:var(--font-body);font-size:1rem;outline:0}
+.news input:focus{box-shadow:4px 4px 0 var(--cyan)}
+
+/* footer */
+footer{background:var(--ink);color:var(--paper);padding:3rem 0 1.5rem;border-top:6px solid var(--yellow)}
+.foot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2rem;margin-bottom:2rem}
+footer h3{font-family:var(--font-display);font-weight:600;font-size:1.05rem;margin-bottom:.8rem;color:var(--yellow)}
+footer ul{list-style:none}
+footer li{margin-bottom:.45rem}
+footer a{text-decoration:none;opacity:.85;font-weight:700;font-size:.95rem}
+footer a:hover{opacity:1;color:var(--pink)}
+.foot-bottom{border-top:1px solid rgba(255,249,240,.2);padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem;font-weight:700;opacity:.7}
+
+/* reveal on scroll */
+.reveal{opacity:0;transform:translateY(26px)}
+.reveal.in{opacity:1;transform:none;transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.3,1)}
+.stagger.in>*{animation:rise .55s cubic-bezier(.2,.7,.3,1) backwards}
+.stagger.in>*:nth-child(1){animation-delay:.02s}
+.stagger.in>*:nth-child(2){animation-delay:.08s}
+.stagger.in>*:nth-child(3){animation-delay:.14s}
+.stagger.in>*:nth-child(4){animation-delay:.2s}
+.stagger.in>*:nth-child(5){animation-delay:.26s}
+.stagger.in>*:nth-child(6){animation-delay:.32s}
+.stagger.in>*:nth-child(7){animation-delay:.38s}
+.stagger.in>*:nth-child(8){animation-delay:.44s}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}}
+
+/* confeti */
+.confetti{position:fixed;z-index:999;font-size:1.6rem;pointer-events:none;will-change:transform,opacity}
+
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{height:300px;margin-top:1rem}
+  .search{order:3;flex-basis:100%}
+  .bar{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="mq">
+    <span>🚚 Envíos en <b>24 horas gratis</b> desde $33.000 en CABA y GBA</span>
+    <span>💳 <b>3 cuotas sin interés</b></span>
+    <span>🏬 También en <b>sucursales</b></span>
+    <span>🎁 <b>Cebramaníacos</b>: descuentos exclusivos</span>
+    <span>🚚 Envíos en <b>24 horas gratis</b> desde $33.000 en CABA y GBA</span>
+    <span>💳 <b>3 cuotas sin interés</b></span>
+    <span>🏬 También en <b>sucursales</b></span>
+    <span>🎁 <b>Cebramaníacos</b>: descuentos exclusivos</span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <div class="bar">
+      <a class="logo" href="#top"><span class="z">🦓</span>cebra<small>juguetes</small></a>
+      <div class="search">🔍<input id="q" type="search" placeholder="Buscar juguetes, marcas, personajes…" aria-label="Buscar productos"></div>
+      <a class="btn ghost cart-btn" href="#ofertas" id="cart">🛒 Carrito<span class="cart-badge" id="cartCount">0</span></a>
+    </div>
+    <nav class="menu" aria-label="Categorías">
+      <a href="#categorias">Categorías</a>
+      <a href="#novedades">Novedades</a>
+      <a class="ofertas" href="#ofertas">🔥 Ofertas</a>
+      <a href="#top">Ventas corporativas</a>
+      <a href="#top">Sucursales</a>
+      <a href="#top">Cebramaníacos</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">Juguetería Cebra</span>
+        <h1 style="margin-top:1rem">Juguetes que <span class="hl">dan vuelta</span> el <span class="hl2">mundo</span> 🌍</h1>
+        <p class="sub">Envíos en <b>24 horas gratis</b> desde $33.000 en CABA y GBA, y a todo el país desde $55.000. 3 cuotas sin interés.</p>
+        <div class="hero-ctas">
+          <a class="btn pink" href="#ofertas">🔥 Ver ofertas</a>
+          <a class="btn" href="#categorias">Explorar categorías</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>+3000</b><span>juguetes</span></div>
+          <div class="stat"><b>24 hs</b><span>envío gratis*</span></div>
+          <div class="stat"><b>3</b><span>cuotas s/interés</span></div>
+        </div>
+      </div>
+      <div class="hero-art" id="heroArt" aria-hidden="true">
+        <span class="float f1">🧸</span>
+        <span class="float f2">🎈</span>
+        <span class="float f3">🚗</span>
+        <span class="float f4">🦖</span>
+        <span class="float f5">🎁</span>
+        <span class="float f6">🧩</span>
+        <span class="float f7">⭐</span>
+        <div class="hero-card"><span class="dot"></span> Envío gratis desde $33.000</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CATEGORÍAS -->
+  <section id="categorias">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>Nuestras <em>categorías</em></h2>
+        <a href="#top">Ver todas →</a>
+      </div>
+      <div class="chips reveal" role="group" aria-label="Filtrar por edad">
+        <button class="chip on">0 a 24 meses</button>
+        <button class="chip">2 a 4 años</button>
+        <button class="chip">5 a 7 años</button>
+        <button class="chip">8 o más años</button>
+      </div>
+      <div class="cats stagger reveal">
+        <a class="cat" href="#top"><span class="emo">👸</span><b>Barbies</b><small>42 productos</small></a>
+        <a class="cat" href="#top"><span class="emo">🧸</span><b>Peluches</b><small>87 productos</small></a>
+        <a class="cat" href="#top"><span class="emo">🔋</span><b>Autos a batería</b><small>35 productos</small></a>
+        <a class="cat" href="#top"><span class="emo">🎨</span><b>Masas</b><small>21 productos</small></a>
+        <a class="cat" href="#top"><span class="emo">🎭</span><b>Disfraces</b><small>56 productos</small></a>
+        <a class="cat" href="#top"><span class="emo">🎲</span><b>Juegos de mesa</b><small>64 productos</small></a>
+        <a class="cat" href="#top"><span class="emo">🏁</span><b>Autos y pistas</b><small>29 productos</small></a>
+        <a class="cat" href="#top"><span class="emo">🧱</span><b>Bloques</b><small>73 productos</small></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFERTA BAND -->
+  <div class="oferta-band" id="ofertas">
+    <div class="wrap">
+      <h2>🔥 Ofertas de <em>diciembre</em> — termina en:</h2>
+      <div class="count" id="count" aria-live="off">
+        <div><b id="cd">00</b><span>días</span></div>
+        <div><b id="ch">00</b><span>hrs</span></div>
+        <div><b id="cm">00</b><span>min</span></div>
+        <div><b id="cs">00</b><span>seg</span></div>
+      </div>
+      <a class="btn" href="#novedades">Quiero las ofertas</a>
+    </div>
+  </div>
+
+  <!-- NOVEDADES -->
+  <section id="novedades">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>¡Novedades! <em>Recién llegados</em></h2>
+        <a href="#top">Ver más →</a>
+      </div>
+      <div class="grid stagger reveal" id="prodGrid">
+
+        <article class="card" data-name="muñeca peppa pig articulada">
+          <span class="badge">20% OFF</span>
+          <div class="art a-pink"><span>🐷</span></div>
+          <div class="info">
+            <h3 class="name">Muñeca Peppa Pig Articulada</h3>
+            <div class="price"><b>$19.990</b><s>$24.990</s><small>Sin impuestos nacionales: $16.520</small></div>
+            <button class="buy">Comprar 🛒</button>
+          </div>
+        </article>
+
+        <article class="card" data-name="burbujero automático luces flamenco">
+          <span class="badge">20% OFF</span>
+          <div class="art a-cyan"><span>🫧</span></div>
+          <div class="info">
+            <h3 class="name">Burbujero Automático con Luces Flamenco</h3>
+            <div class="price"><b>$15.990</b><s>$19.990</s><small>Sin impuestos nacionales: $13.214</small></div>
+            <button class="buy">Comprar 🛒</button>
+          </div>
+        </article>
+
+        <article class="card" data-name="ruleta interactiva abecedario luz sonido">
+          <span class="badge">20% OFF</span>
+          <div class="art a-yellow"><span>🎡</span></div>
+          <div class="info">
+            <h3 class="name">Ruleta Interactiva Abecedario con Luz y Sonido</h3>
+            <div class="price"><b>$79.990</b><s>$99.990</s><small>Sin impuestos nacionales: $66.107</small></div>
+            <button class="buy">Comprar 🛒</button>
+          </div>
+        </article>
+
+        <article class="card" data-name="tren navideño luz sonido duende">
+          <span class="badge hot">🎄 Navidad</span>
+          <div class="art a-green"><span>🚂</span></div>
+          <div class="info">
+            <h3 class="name">Tren Navideño con Luz y Sonido</h3>
+            <div class="price"><b>$47.990</b><s>$59.990</s><small>Sin impuestos nacionales: $47.990</small></div>
+            <button class="buy">Comprar 🛒</button>
+          </div>
+        </article>
+
+        <article class="card" data-name="pileta inflable infantil espacial tobogán">
+          <span class="badge">20% OFF</span>
+          <div class="art a-cyan"><span>🛝</span></div>
+          <div class="info">
+            <h3 class="name">Pileta Inflable Infantil Espacial con Tobogán</h3>
+            <div class="price"><b>$229.990</b><s>$286.990</s><small>Sin impuestos nacionales: $190.074</small></div>
+            <button class="buy">Comprar 🛒</button>
+          </div>
+        </article>
+
+        <article class="card" data-name="colchoneta inflable dragón fantasía">
+          <span class="badge">22% OFF</span>
+          <div class="art a-purple"><span>🐉</span></div>
+          <div class="info">
+            <h3 class="name">Colchoneta Inflable Dragón Fantasía</h3>
+            <div class="price"><b>$36.850</b><s>$47.168</s><small>Sin impuestos nacionales: $30.454</small></div>
+            <button class="buy">Comprar 🛒</button>
+          </div>
+        </article>
+
+        <article class="card" data-name="cama elástica 163 cm">
+          <span class="badge">20% OFF</span>
+          <div class="art a-pink"><span>🤸</span></div>
+          <div class="info">
+            <h3 class="name">Cama Elástica 163 cm</h3>
+            <div class="price"><b>$239.990</b><s>$299.990</s><small>Sin impuestos nacionales: $198.338</small></div>
+            <button class="buy">Comprar 🛒</button>
+          </div>
+        </article>
+
+        <article class="card" data-name="juego de mesa equili bloques">
+          <span class="badge">18% OFF</span>
+          <div class="art a-yellow"><span>🧱</span></div>
+          <div class="info">
+            <h3 class="name">Juego de Mesa Equili Bloques</h3>
+            <div class="price"><b>$13.990</b><s>$16.990</s><small>Sin impuestos nacionales: $11.561</small></div>
+            <button class="buy">Comprar 🛒</button>
+          </div>
+        </article>
+
+        <article class="card" data-name="arcos de fútbol para pileta con pelota">
+          <span class="badge">20% OFF</span>
+          <div class="art a-green"><span>⚽</span></div>
+          <div class="info">
+            <h3 class="name">Arcos de Fútbol para Pileta con Pelota</h3>
+            <div class="price"><b>$39.990</b><s>$49.990</s><small>Sin impuestos nacionales: $33.049</small></div>
+            <button class="buy">Comprar 🛒</button>
+          </div>
+        </article>
+
+        <article class="card" data-name="juego de agua 6 pulpos pileta">
+          <span class="badge">18% OFF</span>
+          <div class="art a-purple"><span>🐙</span></div>
+          <div class="info">
+            <h3 class="name">Juego de Agua 6 Pulpos para Pileta</h3>
+            <div class="price"><b>$8.990</b><s>$10.990</s><small>Sin impuestos nacionales: $7.429</small></div>
+            <button class="buy">Comprar 🛒</button>
+          </div>
+        </article>
+
+      </div>
+      <p class="no-results" id="noRes">🫥 No encontramos eso… probá con otra palabra.</p>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="news">
+    <div class="wrap">
+      <div class="card-news reveal">
+        <h2>Suscribite y recibí <span style="color:var(--pink)">novedades y descuentos</span> exclusivos 🎁</h2>
+        <p>Sé el primero en saber las ofertas. Sin spam, palabra de cebra.</p>
+        <form onsubmit="event.preventDefault();this.querySelector('input').value='';alert('¡Listo! Te suscribiste a Cebra 🦓')">
+          <input type="email" required placeholder="tu@email.com" aria-label="Email">
+          <button class="btn pink" type="submit">Suscribirme</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>Comprar en Cebra</h3>
+        <ul>
+          <li><a href="#categorias">Categorías</a></li>
+          <li><a href="#ofertas">Promociones</a></li>
+          <li><a href="#top">Sucursales</a></li>
+          <li><a href="#top">Preguntas frecuentes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Ayuda</h3>
+        <ul>
+          <li><a href="#top">Términos y condiciones</a></li>
+          <li><a href="#top">Defensa al consumidor</a></li>
+          <li><a href="#top">Arrepentimiento de compra</a></li>
+          <li><a href="#top">Trabajá con nosotros</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contacto</h3>
+        <ul>
+          <li><a href="tel:1121931124">📱 Chat: 11 2193-1124</a></li>
+          <li><a href="mailto:hola@cebra.com.ar">✉️ hola@cebra.com.ar</a></li>
+          <li><a href="#top">📍 Carlos Pellegrini 445, CABA</a></li>
+          <li><a href="#top">🕘 Todos los días de 9 a 24 hs</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Cebramaníacos</h3>
+        <ul>
+          <li><a href="#top">Club de beneficios</a></li>
+          <li><a href="#top">Ventas corporativas</a></li>
+          <li><a href="#top">Quiénes somos</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>🦓 Juguetería Cebra — hecho con mate y muchos juguetes</span>
+      <span>*Envíos en 24 hs gratis desde $33.000 CABA/GBA y $55.000 resto del país</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ---------- reveal on scroll ---------- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* ---------- tilt 3D en tarjetas ---------- */
+const fine=matchMedia('(pointer:fine)').matches;
+if(fine){
+  document.querySelectorAll('.card').forEach(c=>{
+    c.addEventListener('mousemove',e=>{
+      const r=c.getBoundingClientRect();
+      const x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
+      c.style.transform=`perspective(700px) rotateY(${x*7}deg) rotateX(${-y*7}deg) translateY(-4px)`;
+    });
+    c.addEventListener('mouseleave',()=>{c.style.transform=''});
+  });
+  /* parallax suave de los emojis del hero */
+  const art=document.getElementById('heroArt');
+  addEventListener('mousemove',e=>{
+    const x=(e.clientX/innerWidth-.5), y=(e.clientY/innerHeight-.5);
+    art.querySelectorAll('.float').forEach((f,i)=>{
+      const d=(i%3+1)*6;
+      f.style.translate=`${x*d}px ${y*d}px`;
+    });
+  },{passive:true});
+}
+
+/* ---------- confeti emoji al comprar ---------- */
+const EMOS=['🎉','⭐','🎈','✨','🧡','💛','💚','🩷'];
+function confetti(x,y){
+  for(let i=0;i<14;i++){
+    const s=document.createElement('span');
+    s.className='confetti';s.textContent=EMOS[i%EMOS.length];
+    s.style.left=x+'px';s.style.top=y+'px';
+    document.body.appendChild(s);
+    const a=Math.random()*Math.PI*2, d=60+Math.random()*110;
+    s.animate([
+      {transform:'translate(0,0) scale(.6) rotate(0)',opacity:1},
+      {transform:`translate(${Math.cos(a)*d}px,${Math.sin(a)*d-70}px) scale(1.2) rotate(${Math.random()*360-180}deg)`,opacity:0}
+    ],{duration:850+Math.random()*450,easing:'cubic-bezier(.2,.7,.3,1)'}).onfinish=()=>s.remove();
+  }
+}
+
+/* ---------- carrito + comprar ---------- */
+let cart=0;const badge=document.getElementById('cartCount');
+document.querySelectorAll('.buy').forEach(b=>b.addEventListener('click',e=>{
+  cart++;badge.textContent=cart;
+  badge.classList.remove('pop');void badge.offsetWidth;badge.classList.add('pop');
+  confetti(e.clientX,e.clientY);
+  b.textContent='¡Agregado! 🎉';setTimeout(()=>b.textContent='Comprar 🛒',900);
+}));
+
+/* ---------- countdown fin de mes ---------- */
+function tick(){
+  const now=new Date();
+  const end=new Date(now.getFullYear(),now.getMonth()+1,1);
+  let s=Math.max(0,Math.floor((end-now)/1000));
+  const d=Math.floor(s/86400);s-=d*86400;
+  const h=Math.floor(s/3600);s-=h*3600;
+  const m=Math.floor(s/60);s-=m*60;
+  const p=n=>String(n).padStart(2,'0');
+  document.getElementById('cd').textContent=p(d);
+  document.getElementById('ch').textContent=p(h);
+  document.getElementById('cm').textContent=p(m);
+  document.getElementById('cs').textContent=p(s);
+}
+tick();setInterval(tick,1000);
+
+/* ---------- buscador en vivo ---------- */
+const q=document.getElementById('q'),grid=document.getElementById('prodGrid'),noRes=document.getElementById('noRes');
+q.addEventListener('input',()=>{
+  const t=q.value.trim().toLowerCase();
+  let visible=0;
+  grid.querySelectorAll('.card').forEach(c=>{
+    const hit=!t||c.dataset.name.includes(t)||c.textContent.toLowerCase().includes(t);
+    c.style.display=hit?'':'none';if(hit)visible++;
+  });
+  noRes.style.display=visible?'none':'block';
+});
+
+/* ---------- chips de edad ---------- */
+document.querySelectorAll('.chip').forEach(ch=>ch.addEventListener('click',()=>{
+  document.querySelectorAll('.chip').forEach(c=>c.classList.remove('on'));
+  ch.classList.add('on');
+}));
+</script>
+</body>
+</html>
